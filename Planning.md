@@ -28,7 +28,9 @@ This should not be attached to the released game.  Probably not even the source 
         - Roland had the inside of the ring inscribed.  The love of my life, Clare.
     - After the ring was thrown Roland become enraged. He grabbed her arm and she punched him in the face.  This stunned him enough to allow her to run.  As he persued her down the mountain she tripped and feel in a boulder field.  In a panic, she lobbed a mid-sized rock at Roland and began running again.  It hit him squarely in the temple causing massive bleeding a nd later hemorrhaging.  He momentarily passed out.
     - Roland caught up with Clare near an abandoned ice house near the small mountain town.  She ducked into the ice house attempting to hide from him, but he pursued, ungracefully tackling her and causing her to collide with a meat hook lacerating her right lung and causing massive blood loss.
-    - 
+    - As Clare fell to the ground gasping for breath, Roland. in his delirium, did what he could to save her.  Slowly, as he painfully watched, life drained from her.  He gave her a last kiss as she passed and then he passed out beside her.
+    - When he woke, it had been hours, maybe even a day. She was in early rigor mortises.  If not for the cold he would hav ebeen farther along.
+    - Cleaning himself in a stream 
 
 
 
