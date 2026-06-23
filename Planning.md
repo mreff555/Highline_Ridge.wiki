@@ -1,0 +1,31 @@
+# Game planning
+This should not be attached to the released game.  Probably not even the source after release.  This is character development and a linear narrative of the mystery the player must unwind, so it is a complete spoiler.
+
+## Character development
+- *Clare* The love interest of the main character
+- *Roland* The working name for the main character, unknown at the beginning.  A handsome and tough man, but a heavy drinker with mood swings
+
+## High level narritive
+- Roland is a texas ranger.  In 1889, at the age of 29 he was tasked with investigating and taking down the black iron boys.  He works hard and drinks hard.  He's one of the best, but his drinking and drunken tempers have nearly gotten him killed on multiple occasions
+- The Black Iron boys who found themselves out of work and found themselves robbing trains, and anything else to make a buck.
+    - What is different? they are organized, even militarized.  Roland believes they are getting paid by benefactors to terrorize competition
+- Clare was born in 1865 in Graymill and was 24 when she meets Roland.  She is a school teacher with a fiery personality.  Tough as nails but sweet and caring.  Roland falls for her immediately
+    - Clare's father was a chemist and a brilliant strategist when it came to process design.  Philadelphia was booming in the chemical industry at the time and he frequently went away for months at a time.  In his idle time he would draw sketches, his lab notebooks were covered in drawings of apparatus configurations, molecular structures and doodles.
+    -  In 1876, he returned with a gift for clare. A locket celebrating the centennial.  He had drawn a picture of her with her mother.  Clares mother meant the world to her and passed away in 1873 when she was 8.  Clare cherished the locket and never took it off
+    - in 1882 Clares father was murdered in a bank robbery organized by the Black Iron boys.  She was a young independant woman, that still had a grandmother but felt alone in the world.
+    - Clare attended Denver University and received a Bachelors in Science in 1886.  Her education paid for by Horace Tabor, the Silver King, who learned of her and took pity on her after the death of her father.  Clare could have done anything, but her passion was teaching, so she became a school teacher.
+
+- As the two fall in love, Roland continues to pursue the Black Ridge Boys with some success. He had killed a couple of them.  He began getting popular with the wealthy crowd who didn't like him meddling.  They tried to buy him out.  Eventually it started to work.  In the evenings, Roland drank hard.  He also gambled.  He spent a lot of money quickly, and with a wedding date set, he needed money.  It was gradual at first, but he began accepting more payoffs.
+
+- Despite Roland's drunken rages, he finds solace and confort in his fiance and was never anything but kind to her.  That being said she was not immune to the effects of his drinking.  Occasionally he would get dropped off in front of their cabin, and she would find him in the morning.
+
+- Clare loved nature and fell in love with a beautiful meadow far above Graymill, looking over an endless sea of mountains.  There was a giant cottonwood tree there.  They would lay in the shade for hours talking and gazing at the mountains.  Roland proposed to her there.  There was a small church nearby, up the mountain path, just above tree-line.  They set a date.
+
+- Clare eventually learned of the bribes (Need a story on how) she was furious and went to the meadow to find comfort.  When Roland came home, drunk and after having a very rough day, he saw she was gone and assumed she might be at the meadow.
+    - He was actually cut very deep in his left bicep in a knife fight with a gang member.  Ultimately he won but lost quite a bit of blood.
+    - Roland's attempts were innocent at first.  He wanted his fiancée back.  He didn't know, but he knew there were a lot of reasons for her to be angry at him.  The reuniting did not go well.  she was furious that he was slowly capitulating to the gang responsible for her father's murder.
+    - Roland tried to justify it, She wouldn't have it. She threw her engagement ring at him.  Missing and plunging over a cliff.
+        - Roland had the inside of the ring inscribed.  The love of my life, Clare.
+
+
+
