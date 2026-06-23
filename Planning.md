@@ -35,15 +35,15 @@ This should not be attached to the released game.  Probably not even the source 
     - Cleaning himself in a stream he returned to town.  He procured some lumber with some nails and a shovel, and rented a donkey with a cart.  He built her a pine box and placed her in it.  Before closing the lid he wanted something to remember her by.  Her wedding ring was gone and he assumed it had been stolen by the assailants.  Seeing her locket, he took that instead.  He solemnly nailed the casket shut and brought it to the meadow she loved.  He buried her there near the cottonwood tree.
 
     - Roland set off for the mountain town, as it was now getting late.  His memory was continuing to fade.  Who was Clare? Who was the woman that He just buried?, What happened to her?, What was he doing up there?  What is this head injury from?  It was all fading fast.  He felt somewhat lucid but it was all fading fast.
-    - When he returned to town he found a doctor's practice.  The doctor was just closing up shop but when he saw Rolands condition he quickly offered to help and brought Roland inside.  He cleaned his wounds and bandaged them where he could.  He quizzed Roland on what had happened.  Roland honestly didn't remember.  He knew he had come back from the alpine above.  The narrative they concluded was that he must have fell on rock while taking a walk in the wilderness.  The Doctor Asked him where, he was headed from here.  When Roland paused, the doctor suggested he consider getting a room at the saloon.
+    - When he returned to town he found a doctor's practice.  The doctor was just closing up shop but when he saw Roland's condition he quickly offered to help and brought Roland inside.  He cleaned his wounds and bandaged them where he could.  He quizzed Roland on what had happened.  Roland honestly didn't remember.  He knew he had come back from the alpine above.  The narrative they concluded was that he must have fell on rock while taking a walk in the wilderness.  The Doctor Asked him where, he was headed from here.  When Roland paused, the doctor suggested he consider getting a room at the saloon.
 
 - Roland went to the saloon and continued to drink.  he was sporting a multiple wound's including one to the head from the encounter yesterday.  As the sky went black and so did his thoughts.  He was not doing well. the bartender recommended he get a room and he took that advice.
     - In his room there is a bottle of whisky.  It is half full.  It is the same brand of whisky that the bartender poured you earlier. 
 
 - The next morning he woke and remembered nothing. Searching his pockets he found some loose cash and the locket.
 
-
-
+## Supporting scenes
+- The icehouse interior: You step in to an abandoned ice house cut into the side of a hill.  The walls are made of field stone with a compacted dirt floor.  The hooks still hang from the beams above. There is hay spread across the floor, likely to absorb remaining blood.  It appears to be effective as some of the hay is stained 
 
 
 
