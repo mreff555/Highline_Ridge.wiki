@@ -43,7 +43,7 @@ This should not be attached to the released game.  Probably not even the source 
 - The next morning he woke and remembered nothing. Searching his pockets he found some loose cash and the locket.
 
 ## Supporting scenes
-- The icehouse interior: You step in to an abandoned ice house cut into the side of a hill.  The walls are made of field stone with a compacted dirt floor.  The hooks still hang from the beams above. There is hay spread across the floor, likely to absorb remaining blood.  It appears to be effective as some of the hay is stained 
+- The icehouse interior: You step in to an abandoned ice house, cut into the side of a hill.  The walls are made of field stone with a compacted dirt floor.  The hooks still hang from the beams above. There is hay spread across the floor, likely to absorb remaining blood.  It appears to be effective as some of the hay is stained.  A woman's scarf, irreparably damaged, hangs from one of the hooks.  In passing you detect a familiar scent, which you cannot place, but in an eerie environment it brings with it, a strange sense of calm.
 
 
 
