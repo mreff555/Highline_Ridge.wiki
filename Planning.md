@@ -38,6 +38,7 @@ This should not be attached to the released game.  Probably not even the source 
     - When he returned to town he found a doctor's practice.  The doctor was just closing up shop but when he saw Rolands condition he quickly offered to help and brought Roland inside.  He cleaned his wounds and bandaged them where he could.  He quizzed Roland on what had happened.  Roland honestly didn't remember.  He knew he had come back from the alpine above.  The narrative they concluded was that he must have fell on rock while taking a walk in the wilderness.  The Doctor Asked him where, he was headed from here.  When Roland paused, the doctor suggested he consider getting a room at the saloon.
 
 - Roland went to the saloon and continued to drink.  he was sporting a multiple wound's including one to the head from the encounter yesterday.  As the sky went black and so did his thoughts.  He was not doing well. the bartender recommended he get a room and he took that advice.
+    - In his room there is a bottle of whisky.  It is half full.  It is the same brand of whisky that the bartender poured you earlier. 
 
 - The next morning he woke and remembered nothing. Searching his pockets he found some loose cash and the locket.
 
