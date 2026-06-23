@@ -26,6 +26,9 @@ This should not be attached to the released game.  Probably not even the source 
     - Roland's attempts were innocent at first.  He wanted his fiancée back.  He didn't know, but he knew there were a lot of reasons for her to be angry at him.  The reuniting did not go well.  she was furious that he was slowly capitulating to the gang responsible for her father's murder.
     - Roland tried to justify it, She wouldn't have it. She threw her engagement ring at him.  Missing and plunging over a cliff.
         - Roland had the inside of the ring inscribed.  The love of my life, Clare.
+    - After the ring was thrown Roland become enraged. He grabbed her arm and she punched him in the face.  This stunned him enough to allow her to run.  As he persued her down the mountain she tripped and feel in a boulder field.  In a panic, she lobbed a mid-sized rock at Roland and began running again.  It hit him squarely in the temple causing massive bleeding a nd later hemorrhaging.  He momentarily passed out.
+    - Roland caught up with Clare near an abandoned ice house near the small mountain town.  She ducked into the ice house attempting to hide from him, but he pursued, ungracefully tackling her and causing her to collide with a meat hook lacerating her right lung and causing massive blood loss.
+    - 
 
 
 
