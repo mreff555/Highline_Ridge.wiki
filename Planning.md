@@ -30,7 +30,8 @@ This should not be attached to the released game.  Probably not even the source 
     - Roland caught up with Clare near an abandoned ice house near the small mountain town.  She ducked into the ice house attempting to hide from him, but he pursued, ungracefully tackling her and causing her to collide with a meat hook lacerating her right lung and causing massive blood loss.
     - As Clare fell to the ground gasping for breath, Roland. in his delirium, did what he could to save her.  Slowly, as he painfully watched, life drained from her.  He gave her a last kiss as she passed and then he passed out beside her.
     - When he woke, it had been hours, maybe even a day. She was in early rigor mortises.  If not for the cold he would hav been farther along.  He had no memory of what had happen and assumed they had been assulted by the Black Iron Boys.  He mourned her passing and sought to bury her.
-    - Cleaning himself in a stream he returned to town.  He procured some lumber with some nails and a shovel, and rented a donkey with a cart.  He built her a pine box and placed her in it.  Before closing the lid he wanted something to remember her by.  Her wedding ring was gone and he assumed it had been stolen by the assailants.  Seeing her locket, he took that instead.  He solemly nailed the 
+    - Cleaning himself in a stream he returned to town.  He procured some lumber with some nails and a shovel, and rented a donkey with a cart.  He built her a pine box and placed her in it.  Before closing the lid he wanted something to remember her by.  Her wedding ring was gone and he assumed it had been stolen by the assailants.  Seeing her locket, he took that instead.  He solemly nailed the casket shut and brought it to the meadow she loved.  He buried her there near the cottonwood tree.
+
 
 
 
