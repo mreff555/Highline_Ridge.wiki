@@ -34,7 +34,13 @@ This should not be attached to the released game.  Probably not even the source 
     - When he woke, it had been hours, maybe even a day. She was in early rigor mortises.  If not for the cold he would hav been farther along.  He had no memory of what had happen and assumed they had been assulted by the Black Iron Boys.  He mourned her passing and sought to bury her.
     - Cleaning himself in a stream he returned to town.  He procured some lumber with some nails and a shovel, and rented a donkey with a cart.  He built her a pine box and placed her in it.  Before closing the lid he wanted something to remember her by.  Her wedding ring was gone and he assumed it had been stolen by the assailants.  Seeing her locket, he took that instead.  He solemly nailed the casket shut and brought it to the meadow she loved.  He buried her there near the cottonwood tree.
 
-- That same night he went into the mountain town and drowned his sorrows at the saloon,  he was sporting a black eye and healing head wound from the encounter yesterday.  As the sky went black and so did his thoughts, the bartender recommended he get a room and he took that advice.
+- That same night he went into the mountain town and drowned his sorrows at the saloon,  he was sporting a black eye and multiple healing wound's including one to the head from the encounter yesterday.  As the sky went black and so did his thoughts, the bartender recommended he get a room and he took that advice.
+
+- The next morning he woke and remembered nothing. Searching his pockets he found some loose cash and the locket.
+- Walking out of town he purchased Ammo for his rifie. 
+
+
+
 
 
 
