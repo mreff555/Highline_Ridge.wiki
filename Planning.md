@@ -41,12 +41,25 @@ This should not be attached to the released game.  Probably not even the source 
     - In his room there is a bottle of whisky.  It is half full.  It is the same brand of whisky that the bartender poured you earlier. 
 
 - The next morning he woke and remembered nothing. Searching his pockets he found some loose cash and the locket.
+- Not knowing how to proceed, he wanders around he explores the town.
+    - Roland visits the Haberdashery, and decides to buy a wallet to hold the loose change
+
 
 ## Supporting scenes
 - The icehouse interior: You step in to an abandoned ice house, cut into the side of a hill.  The walls are made of field stone with a compacted dirt floor.  The hooks still hang from the beams above. There is hay spread across the floor, likely to absorb remaining blood.  It appears to be effective as some of the hay is stained.  A woman's scarf, irreparably damaged, hangs from one of the hooks.  In passing you detect a familiar scent, which you cannot place, but in an eerie environment it brings with it, a strange sense of calm.
 
 There is a badge to be found here.
 
+## Letter on cabinet basement desk
+*written in sloppy but scrawled cursive with a print representation the dialog UI*
+
+J.C.
+
+McFaddin's Ironworks has been dealt with.  You shouldn't have trouble from them anymore.  At least, not anytime soon.  They will need to hire new staff, and clean out the Crucibles.  Unfortunately, this one is going to cost you extra.  Roland and his men showed up at the last minute and took out 8 of my men.  In time, I will deal him if you do not.  Until then, his increased attention to my team is complicating things.  You can expect a significant hazard pay line item on my invoices, until he is dealt with.
+
+Another thing.  I want to meet in person this time.  Let us just say I would like to meet my elusive benefactor.  Don't worry, we will be discrete.  Meet me on the ridge off the north face of the peak near your cabin on Sunday the 29th.  Be there at 10 o'clock, I want to be off that summit before the storm comes in.  I'll be alone and un-armed.  I expect the same from you.
+
+Hector,
 
 
 
