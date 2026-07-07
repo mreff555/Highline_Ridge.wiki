@@ -45,7 +45,8 @@ This should not be attached to the released game.  Probably not even the source 
     - Roland visits the Haberdashery, and decides to buy a wallet to hold the loose change
 
 
-## Supporting scenes
+# Supporting scenes
+## Exploring the icehouse
 - The icehouse interior: You step in to an abandoned ice house, cut into the side of a hill.  The walls are made of field stone with a compacted dirt floor.  The hooks still hang from the beams above. There is hay spread across the floor, likely to absorb remaining blood.  It appears to be effective as some of the hay is stained.  A woman's scarf, irreparably damaged, hangs from one of the hooks.  In passing you detect a familiar scent, which you cannot place, but in an eerie environment it brings with it, a strange sense of calm.
 
 There is a badge to be found here.
@@ -61,5 +62,6 @@ Another thing.  I want to meet in person this time.  Let us just say I would lik
 
 Hector,
 
-
+## The deadbeat
+When you try to buy crampons at the hardware store, the man acknowledges you request saying "Just a second." and heads into the back room to retrieve them.  He returns with an angered look on his face, spits, and looks you dead in the eye "Well I had some.  I sold the last pair to that deadbeat miner on credit.  Come to think of it I sold that piece of shit quite a bit on credit."  He grabs his ledger and looks it over. "That fucker owes me $50."  He composes himself, wiping his brow and 
 
