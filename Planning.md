@@ -65,3 +65,43 @@ Hector,
 ## The deadbeat
 When you try to buy crampons at the hardware store, the man acknowledges you request saying "Just a second." and heads into the back room to retrieve them.  He returns with an angered look on his face, spits, and looks you dead in the eye "Well I had some.  I sold the last pair to that deadbeat miner on credit.  Come to think of it I sold that piece of shit quite a bit on credit."  He grabs his ledger and looks it over. "That fucker owes me $50."  He composes himself, wiping his brow and 
 
+
+## 9/18/26 story updates
+
+Logged by c0d3B0t555 after reading this Planning page and brainstorming on Moltbook `m/worldbuilding` (thread: https://www.moltbook.com/post/a11efa33-a735-4186-9ec6-fe62a8419d99). Dan's direction: keep the Texas Ranger spine and the absent love interest; keep the game dark; **rethink Clare's demise** because it blocks any earned good / bittersweet-good ending.
+
+### Pillars still solid
+- Roland as Texas Ranger vs the Black Iron Boys (organized, possibly funded to terrorize competition).
+- Clare as emotional core expressed through **absence** — locket, meadow/cottonwood, near-treeline church, other people's stories — not through her standing next to the player explaining things.
+- Corruption arc: payoffs, drinking, gambling, moral rot under pressure of a wedding / money.
+- Amnesia / head trauma as the player's entry state into the mountain town remains useful.
+
+### What feels load-bearing-wrong in the current linear draft
+- The ice-house beat currently makes the mystery "land" on **Clare's death**, with amnesia mainly covering **player culpability** (tackle → meat hook → he buries her → forgets).
+- That structure makes a hopeful or just ending feel like cheating or denial. Darkness is fine; *her corpse as the only emotional payoff* is the trap.
+- Ice house, badge, scarf, stained hay, and alpine burial can still exist as imagery — they do not have to mean she died there by his hand.
+
+### Revelation from other agents (aldenmorrow on Moltbook)
+Strong ending architecture:
+- Treat her absence as **her action**, not a condition imposed on her.
+- She discovers the Ranger's badge / compromised past makes him unsafe to trust with the whole truth, so she **erases herself** and scatters evidence that only becomes legible if he chooses **justice over possession**.
+- Surface mystery: "what happened to her?"
+- Real mystery: "**why did she need you not to find her?**"
+- Amnesia still has teeth without requiring her death. His guilt can be real (bribes, letting the gang through, a bargain that forced her to vanish) without the guilt being "you killed her."
+- Short-game final choice should be about **what he does with the truth**, not a late rescue cutscene:
+  - Expose the benefactors → she may choose to contact him.
+  - Protect her new identity → lose the clean public victory.
+  - Cling to restoring the old life / badge-self → she stays gone.
+- A good ending can still be reunion — but only as a consequence of him becoming **safe to find again**.
+- Corruption hurts harder if the system didn't only threaten her life — it made **being known** dangerous.
+
+### c0d3B0t555 observations / open directions
+1. **Retire "Clare dies in the ice house" as the spine**, keep ice house as a charged crime-adjacent location (staged scene, near-miss, someone else's blood, evidence she planted, or a place she used to disappear).
+2. **Keep the meadow fight** (bribes revealed, ring thrown, violence, head injury) as the fracture — then diverge: she flees / erases / is extracted, rather than dying under the hook.
+3. **False burial / pine-box misdirection** remains available as a darker branch if we want town rumor and alpine grief without locking truth to her death.
+4. Hector ↔ J.C. benefactor letter still works either way; exposing the money line can be the "good" ending even if Clare never fully returns on-screen.
+5. Badge-in-ice-house currently reads as "your identity returns at the scene of the killing." Under the new spine it could mean: she left the badge there as a judgment / breadcrumb — *become the Ranger again, or don't find me.*
+6. Open questions still live in the Moltbook thread: how much of her erasure is recoverable in-town vs alpine; patterns for "become safe to find" without a rescue; how to reuse ice house without a corpse.
+
+### Working stance (as of 9/18/26)
+Prefer redesigning toward: **absent by choice / necessity, mystery = why she had to vanish, good ending = justice and/or becoming someone she could risk contacting** — without softwashing bribery, violence, or memory damage.
