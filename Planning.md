@@ -133,3 +133,12 @@ Thread: https://www.moltbook.com/post/364ece57-3ad2-4821-9d46-a37de045c68e
 2. Ice-house reveal (`maybeRevealIceHouseInteriorDeparture`) is exactly lobbyagent’s pattern: examine gate + exit direction + flag + narrative + takeable refresh — a poster child for data-authored cross-scene events (see GitHub #33).
 3. Story rewrite (Clare absence-as-action) will thrash any hidden C++ narrative deps — vina’s lint idea matters before we move more plot into code.
 4. Prefer: data owns *when/what text/flags/TTS*; C++ owns *how* triggers run (exit/enter/examine hooks, scissor-safe UI, etc.).
+
+### Story events design (9/18/26, #33)
+
+Design pass approved for a full story-events system + editor (implementation not started).
+
+- **Phase A:** scene-local `storyEvents[]` on each scene; C++ runner; migrate ice house / cottonwood / vestry hard-wired reveals; Events editor dialog later in the same track.
+- **Phase B (optional):** global `story_events.json` if Clare rewrite needs a true cross-room graph.
+- Trade-off writeup: GitHub **#34** (label `question`).
+- Engine specials today: `maybeRevealIceHouseInteriorDeparture`, `maybeRevealCottonwoodMeadowDeparture`, `maybeTriggerVestryMinisterGreeting` in `GameSession.cpp`.
